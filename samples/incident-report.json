@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-27T11:30:00-08:00",
+  "hostname": "ENDPOINT-LAB-01",
+  "mode": "remediate",
+  "checks": [
+    {
+      "check": "disk_space_c",
+      "status": "PASS",
+      "value": "34.2% free",
+      "target": ">= 15% free",
+      "action": "None"
+    },
+    {
+      "check": "service_Spooler",
+      "status": "REMEDIATED",
+      "value": "Status: Stopped",
+      "target": "Running",
+      "action": "Started Spooler (verified Running)"
+    }
+  ]
+}

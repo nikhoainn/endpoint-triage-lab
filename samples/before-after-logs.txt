@@ -1,0 +1,29 @@
+﻿=== 1. DRY-RUN (FAULT PRESENT) ===
+
+check            status value                    action                               
+-----            ------ -----                    ------                               
+disk_space_c     FAIL   1% free                  None                                 
+memory_usage     PASS   75.7% used               None                                 
+service_Spooler  FAIL   Status: Stopped          [DRY-RUN] Would start service Spooler
+service_W32Time  PASS   Status: Running          None                                 
+service_Dnscache PASS   Status: Running          None                                 
+dns_google.com   PASS   2404:6800:4017:807::200e None                                 
+dns_github.com   PASS   20.205.243.166           None                                 
+
+
+Report saved to C:\WINDOWS\system32\endpoint-triage-lab\logs\audit-report.json
+
+=== 2. REMEDIATE (AUTO-FIX + VERIFY) ===
+
+check            status     value                    action                            
+-----            ------     -----                    ------                            
+disk_space_c     FAIL       1% free                  None                              
+memory_usage     PASS       75.8% used               None                              
+service_Spooler  REMEDIATED Status: Stopped          Started Spooler (verified Running)
+service_W32Time  PASS       Status: Running          None                              
+service_Dnscache PASS       Status: Running          None                              
+dns_google.com   PASS       2404:6800:4017:807::200e None                              
+dns_github.com   PASS       20.205.243.166           None                              
+
+
+Report saved to C:\WINDOWS\system32\endpoint-triage-lab\logs\audit-report.json

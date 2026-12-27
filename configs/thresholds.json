@@ -1,0 +1,7 @@
+﻿{
+  "disk_free_percent_min": 15,
+  "memory_used_percent_max": 85,
+  "critical_services": ["Spooler", "W32Time", "Dnscache"],
+  "dns_test_hosts": ["google.com", "github.com"],
+  "max_failed_logins_24h": 5
+}
